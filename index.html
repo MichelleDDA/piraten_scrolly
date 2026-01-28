@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+	<div class="main">
+		
+		<div class="noscrolly">
+			<!-- Titel -->
+			<h1>Piraten und Politik – Wenn Handelsrouten zu Krisenzonen werden</h1>
+
+			<!-- Einleitung --> 
+			<p>
+				In einer Zeit, die zunehmend von geopolitischen Umbrüchen, Machtverschiebungen und Konflikten geprägt ist, rückt ein Problem in den Fokus, welches länger als so gut wie überwunden galt: Die Piraterie. Als Akt der Piraterie gelten jegliche Art kriminellen Überfälle auf See, dazu zählt auch Angriffe von neutralen Handelsschiffen und das Entführen von Besatzungen. 
+			</p>
+
+		</div>
+
+		<!-- Definition einer Klasse im style.css wird ausgeführt, wenn aufgerufen-->
+		<!-- id="first" ist die Identifikation des ersten Scrolly-Bereiches darin wird das Video eingebunden (statisch -> class= "sticky-img")-->
+		<div class="scrolly" id="first">
+			<div class="figure">
+				<video class="sticky-img">
+					<source src="assets/00A_Main_04.mp4" type="video/mp4">
+				</video>
+			</div>
+
+			<!-- class = "step" sind die einzelnen Abschnitte, welche über den Bildschirm laufen beim scrollen
+				<div> bei class ohne /
+				"article" markiert den Bezugscontainer-->
+			<div class="article">
+				<div class="step">
+					<p>Am 01. Januar 2026 wird vor der Küste Somalias ein Fischerboot von Piraten angegriffen.</p>
+				</div>
+				<div class="step">
+					<p>Der Verbleib der 19 Crew-Mitglieder ist bis heute unbekannt.</p>
+				</div>
+				<div class="step">
+					<p>Zwischen <span class="jahreszahl">2020</span> und <span class="jahreszahl">Juni 2024</span> wurden 579 Sichtungen und Angriffe von Piraten gemeldet.</p>
+				</div>
+				<div class="step">
+					<p>Daraus lassen sich die heute bestehenden Hotspots definieren.</p>
+				</div>
+				<div class="step">
+					<p>Ab <span class="jahreszahl">1991</span>  ist die politische Situation in Nigeria zunehmend von <span class="gelb">Instabilität</span> geprägt. Der Beginn des heute grössten Hotspots.</p>
+				</div>
+				<div class="step">
+					<p><span class="jahreszahl">2023</span> beginnt die Huthi-Bewegung im Jemen mit gezielten <span class="orange">Angriffen auf Handelsschiffe.</span></p>
+				</div>
+				<div class="step">
+					<p> Ab <span class="jahreszahl">2024</span> werden im Golf von Oman gezielt <span class="orange">staatlich-gestützte Piraterie Angriffe</span> eingesetzt.</p>
+				</div>
+				<div class="step">
+					<p> Einer der bekanntesten Piraten-Hotspots befindet sich hier.</p>
+				</div>
+				<div class="step">
+					<p> Er setzt sich aus dem Roten Meer und dem Golf von Aden zusammen.</p>
+				</div>
+				<div class="step">
+					<p> Pro Tag wird diese Seehandelsroute von circa 400 Schiffen befahren.</p>
+				</div>
+			</div>
+		</div>
+
+		<!-- Zweiter Scrolly-Bereich für das zweite Video -->
+		<div class="scrolly" id="second">
+			<div class="figure">
+				<video class="sticky-img">
+					<source src="assets/00B_Main_04.mp4" type="video/mp4">
+				</video>
+			</div>
+
+			<div class="article">
+
+				<div class="step">
+					<p> Die Piratenangriffe beginnen im Jahr <span class="jahreszahl">1991</span> auf Grund des Zerfalls der Diktatur in Somalia. Es folgt eine Periode der Instabilität.</p>
+				</div>
+				<div class="step">
+					<p> Ab <span class="jahreszahl">2008</span> nehmen die Vorfälle aufgrund des keimenden Handels und fehlender Küstenwache immer weiter zu.</p>
+				</div>
+				<div class="step">
+					<p> In dem Jahr gab es 181 Überfälle. Davon 47 mit Entführung des Schiffes inklusive der Crew.</p>
+				</div>
+				<div class="step">
+				</div>
+				<div class="step">
+					<p> Ab 2012 gibt es zunehmend militärische Intervention von aussen. Dies führt zu einem Rückgang der Zahlen.</p>
+				</div>
+				<div class="step">
+					<p> 2017 stellt die NATO ihre Anti-Piratenoperation ein, was zu einer kurzfristigen Zunahme führt.</p>
+				</div>
+				<div class="step">
+				</div>
+				<div class="step">
+					<p> 2023 eskaliert der Bürgerkrieg im Jemen zwischen der offiziellen Regierung und den Huthi-Rebellen endgültig.</p>
+				</div>
+				<div class="step">
+					<p> Die Huthi beginnen mit dem gezielten Bombardieren von Handelsschiffen. Der Hotspot flammt erneut auf.</p>
+				</div>
+				<div class="step">
+					<p> Bereits in der ersten Hälfte von 2024 wurden 94 Angriffe gemeldet.</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="noscrolly" id="noscrolly-credits">
+
+			<!-- Credits --> 
+			<h3>Credits</h3>
+			<p> Modul Share 3 </p>
+			<p> 05.01. - 30.01.2026 </p>
+			<p> Studentin: Michelle </p>
+			<p>	Dozenten: Jonas, Simon </p>
+			<p> BA Data Design + Art</p>
+			<p>	Hochschule Luzern – Design Film Kunst </p>
+			<p> © HSLU, 2026</p>
+			<p>	Daten: Maritime Safety Information</p>
+
+		</div>
+		</div>
+
+
+
+	</div>
+
+	<!-- Einbindung der JavaScript Dateien zum Ermöglichen des Scroll-Effekts
+		1. Visualisierungsbibliothek für dynamische und interaktive Grafiken
+		2. Erkennt Scroll-Events und steuert die Animation basierend auf Position 
+		3. Definiert spezifische Logik -> z.B. id= "first", Regelt Video-Timing und Übergänge zwischen Steps-->
+	<script src="js/d3.min.js"></script>
+	<script src="js/scrollama.min.js"></script>
+	<script src="js/config.js"></script>
+</body>
+
+</html>

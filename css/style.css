@@ -1,0 +1,123 @@
+/* Hinzufügen einer globalen Schriftart*/
+* {
+  font-family: 'Proxima Nova', sans-serif;
+  /*font-weight: bold;*/
+  color: #EFF1F4;
+}
+
+html, body{
+  /* Hintergrundfarbe der Seite */
+  background-color: #182633;
+}
+
+/* Style für die normalen textbereiche, die nicht zum Scrolly gehören*/
+.noscrolly {
+  padding: 20px;
+  max-width: 393px;
+  margin: 0 auto;;
+  text-align: left;
+  
+}
+
+/* Scoped styling for the credits block: reduce line spacing only here */
+#noscrolly-credits p,
+#noscrolly-credits div {
+  line-height: 1.1;
+  margin: 0.15em 0;
+}
+
+/* Style für den Scrolly-Bereich */
+.article {
+  position: relative;
+  padding: 0;
+
+  /* Maximale Breite des Scrolly-Bereichs */
+  max-width: 16rem;
+  margin: 0 auto;
+  background-color: NONE;
+}
+
+/* Container für Scrolly-Video --> sticky (Element bleibt an der Position) */
+.figure {
+  position: -webkit-sticky;
+  position: sticky;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 0;
+  left: 0;
+  margin: 0 auto;
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+  z-index: 0;
+  width: 393px;
+  height: 100vh;
+}
+
+/* Container für gesamten Text-Schritt
+  Jeder Step --> Gesamter Bildschirm */
+.step {
+  margin: 0 auto 0 auto;
+  padding: 0;
+  height: 100vh;
+  background-color: NONE;
+}
+
+
+/* Text innerhalb eines Steps 
+  Wenn ein <p> vor Text wird diese Klasse angewendet */
+.step p {
+  font-size: 18px;
+  margin: 0;
+  padding: 10px 18px;
+  line-height: 1.4;
+
+  text-align: left;
+  hyphens: auto;
+  word-break: normal;
+
+  /* Hintergrund und Rahmen um den Textfeldes im Scrolly*/
+  background-color: #182633dd;
+  border-color: #EFF1F4;
+  border: 2px solid;
+
+  /* Abgerundete Ecken */
+  border-radius: 10px
+}
+
+/* Hervorhebung von einzelnen Wörtern im Text */
+.gelb {
+  background-color: #F8A917;
+  padding: 0 4px;
+  border-radius: 0px;
+  color:#182633
+}
+
+.orange {
+  background-color: #EF5914;
+  padding: 0 4px;
+  border-radius: 0px;
+  color:#182633
+}
+
+.rot {
+  background-color: #FF1B10;
+  padding: 0 4px;
+  border-radius: 0px;
+  color:#182633
+}
+
+/* Jahreszahlen*/
+.jahreszahl {
+  font-weight:bold;
+}
+
+/* Platziert das Video innderhalb des Containers --> Zentrierung usw. */
+.sticky-img {
+  margin: 0 auto;
+  width: 393px;
+  height: 863px;
+  object-fit: scale-down;
+  overflow: hidden;
+}
